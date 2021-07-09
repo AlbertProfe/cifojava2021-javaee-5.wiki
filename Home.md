@@ -19,7 +19,7 @@ JPA @Entity Employee and Images uploading/downloading
         - spring.data.mongodb.uri=mongodb+srv://cifo:XXXX@clustertest.XXXX.mongodb.net/employeeDB?retryWrites=true
    - Swagger: 
         - http://localhost:8086/swagger-ui.html#/ 
-   - @RestController for images of Employee with MongoDB
+   - @RestController for images of Employee with MongoDB & JPA
         - `public EmployeeImage addEmployeeImage(@RequestParam String name, @RequestParam MultipartFile file) throws IOException`
         - `public ResponseEntity<byte[]> getEmployeeImage(@RequestParam String id) throws SQLException`
    - @RestController for Employee @Entity data with H2 local
