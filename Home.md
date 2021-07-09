@@ -4,7 +4,7 @@ Welcome to the cifojava2021-javaee-5 wiki!
 JPA @Entity Employee and Images uploading/downloading
 - Spring Boot JPA @RestController without View and Thymeleaf
 - Rest Controller with image `public class EmployeeImageController` and Swagger
-- Applications.properties
+- Application.properties
 - Classes: JPA @Entity Employee and CrudRepository Interface
 - Database: H2 (local or in Memory) and ddl.auto **for data**
 - MongoDB connection and db **for images**
