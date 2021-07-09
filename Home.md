@@ -19,6 +19,7 @@ JPA @Entity Employee and Images uploading/downloading
         - spring.data.mongodb.uri=mongodb+srv://cifo:XXXX@clustertest.XXXX.mongodb.net/employeeDB?retryWrites=true
    - Swagger and @RestController for images of Employee with MongoDB
    - @RestController for Employee @Entity data with H2 local
+   - Get images to our HTML wiht <a href="http://localhost:8086/getEmployeeImage?**id=60e803f1a8ba7a1256b36fac**">
   
 
 
@@ -38,3 +39,5 @@ JPA @Entity Employee and Images uploading/downloading
 
 `Download an image wiht API Rest and Swagger:`
 <a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/swaggerRest_image4.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/swaggerRest_image4.png" width="600"></a>
+
+
