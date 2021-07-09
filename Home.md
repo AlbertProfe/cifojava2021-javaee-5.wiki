@@ -15,9 +15,10 @@ JPA @Entity Employee and Images uploading/downloading
 ## mongoDBimage (java-EE spring)
 
 - mongoDBimage: MongoDB connection
-   - Application.properties: spring.data.mongodb.uri=mongodb+srv://cifo:XXXX@clustertest.XXXX.mongodb.net/employeeDB?retryWrites=true
-   - Swagger and @RestController for images
-   - 
+   - Application.properties:
+        - spring.data.mongodb.uri=mongodb+srv://cifo:XXXX@clustertest.XXXX.mongodb.net/employeeDB?retryWrites=true
+   - Swagger and @RestController for images of Employee with MongoDB
+   - @RestController for Employee @Entity data with H2 local
   
 
 
