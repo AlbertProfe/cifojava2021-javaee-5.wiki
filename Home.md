@@ -28,3 +28,7 @@ JPA @Entity Employee and Images uploading/downloading
 
 
 <a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/swaggerRest_image2.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/swaggerRest_image2.png" width="600"></a>
+
+<a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/swaggerRest_image3.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/swaggerRest_image3.png" width="600"></a>
+
+<a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/swaggerRest_image4.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/swaggerRest_image4.png" width="600"></a>
