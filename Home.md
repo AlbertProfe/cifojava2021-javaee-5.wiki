@@ -44,7 +44,7 @@ JPA @Entity Employee and Images uploading/downloading
   - EmployeeItems detail
       - Courses
       - Expenses
-      - Holidays
+      - Holidays *to-do*
       - Upload Image    
 
 
