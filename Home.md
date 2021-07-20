@@ -71,6 +71,7 @@ JPA @Entity Employee and Images uploading/downloading
   - Thymeleaf pagination *to-do*
   - Thymeleaf validation *to-do*
   - Abstract class and inhrence with audit and DTO *to-do*
+  - Java 8 and H2 in memory to `DEPLOY: upload to Heroku`
 
 ## mongoDBimage (java-EE spring)
 
