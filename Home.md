@@ -29,6 +29,20 @@ JPA @Entity Employee and Images uploading/downloading
 <a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/2021-07-MongoDB-000042.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/2021-07-MongoDB-000042.png" width="300"></a>
 
 
+- employeeCourse: 
+   - Application.properties: mongoDB and H2
+   - Java classes JPA
+      - n:m TA as two @Entity and 1:n n:1 1:n
+      - Employee <> Expense
+      - Employee <> Holidays
+      - Employee <> Enrollment <> Course <> Certificate  
+
+`Employee JPA realtionships:`
+
+<a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeCourse.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeCourse.png" width="300"></a>
+
+
+
 ## mongoDBimage (java-EE spring)
 
 - mongoDBimage: MongoDB connection
