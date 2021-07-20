@@ -45,7 +45,8 @@ JPA @Entity Employee and Images uploading/downloading
       - Courses
       - Expenses
       - Holidays *to-do*
-      - Upload Image    
+      - Upload Image
+      - Employee Detail with image (from mongoDB)  *to-do*  
 
 
 `Employee JPA relationships:`
