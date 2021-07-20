@@ -68,8 +68,9 @@ JPA @Entity Employee and Images uploading/downloading
       - Upload Image 
   - Enrollments *to-do*
   - Courses and filters *to-do*
-  - Thyemleaf pagination *to-do*
-  - Thyemleaf validation *to-do*
+  - Thymeleaf pagination *to-do*
+  - Thymeleaf validation *to-do*
+  - Abstract class and inhrence with audit and DTO *to-do*
 
 ## mongoDBimage (java-EE spring)
 
