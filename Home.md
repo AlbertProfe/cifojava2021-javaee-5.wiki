@@ -14,11 +14,11 @@ JPA @Entity Employee and Images uploading/downloading
 - employeeCourse: 
    - Application.properties: mongoDB and H2
    - Java classes JPA
-      - n:m TA as two @Entity and '1:n' 'n:1' '1:n'
-      - Employee <> Expense (@Entity H2) '1:n' bidirectional
-      - Employee <> Holidays (@Entity H2) '1:n' unidirectional
-      - Employee <> Enrollment <> Course <> Certificate (@Entity H2)  'n:m'
-      - Employee <> EmployeeImage (@Document MongoDB) '1:1' birectional
+       n:m TA as two @Entity and `1:n` `n:1` `1:n`
+      - Employee <> Expense (@Entity H2) `1:n` bidirectional
+      - Employee <> Holidays (@Entity H2) `1:n` unidirectional
+      - Employee <> Enrollment <> Course <> Certificate (@Entity H2)  `n:m`
+      - Employee <> EmployeeImage (@Document MongoDB) `1:1` birectional
   - Rest Controller (Employee and EmployeeImage) 
 
 
@@ -35,11 +35,11 @@ JPA @Entity Employee and Images uploading/downloading
 - employeeCourse2: 
    - Application.properties: mongoDB and H2
    - Java classes JPA
-      - n:m TA as two @Entity and '1:n' 'n:1' '1:n'
-      - Employee <> Expense (@Entity H2) '1:n' bidirectional
-      - Employee <> Holidays (@Entity H2) '1:n' unidirectional
-      - Employee <> Enrollment <> Course <> Certificate (@Entity H2)  'n:m'
-      - Employee <> EmployeeImage (@Document MongoDB) '1:1' birectional
+      - n:m TA as two @Entity and `1:n` `n:1` `1:n`
+      - Employee <> Expense (@Entity H2) `1:n` bidirectional
+      - Employee <> Holidays (@Entity H2) `1:n` unidirectional
+      - Employee <> Enrollment <> Course <> Certificate (@Entity H2)  `n:m`
+      - Employee <> EmployeeImage (@Document MongoDB) `1:1` birectional
   - Rest Controller (Employee and EmployeeImage)
   - EmployeeItems detail
       - Courses
