@@ -52,7 +52,24 @@ JPA @Entity Employee and Images uploading/downloading
 
 <a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeCourse.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeCourse.png" width="500"></a>
 
-
+- employeeCourse3: 
+   - Application.properties: mongoDB and H2
+   - Java classes JPA
+      - n:m TA as two @Entity and `1:n` `n:1` `1:n`
+      - Employee <> Expense (@Entity H2) `1:n` bidirectional
+      - Employee <> Holidays (@Entity H2) `1:n` unidirectional
+      - Employee <> Enrollment <> Course <> Certificate (@Entity H2)  `n:m`
+      - Employee <> EmployeeImage (@Document MongoDB) `1:1` birectional
+  - Rest Controller (Employee and EmployeeImage)
+  - EmployeeItems detail
+      - Courses
+      - Expenses
+      - Holidays
+      - Upload Image 
+  - Enrollments *to-do*
+  - Courses and filters *to-do*
+  - Thyemleaf pagination *to-do*
+  - Thyemleaf validation *to-do*
 
 ## mongoDBimage (java-EE spring)
 
