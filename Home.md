@@ -34,6 +34,10 @@ JPA @Entity Employee and Images uploading/downloading
 
 - employeeCourse2: 
    - Application.properties: mongoDB and H2
+   - Layout and fragment
+      - layout.html
+      - layout_login.html
+      - layout_detail.html *to-do*
    - Java classes JPA
       - n:m TA as two @Entity and `1:n` `n:1` `1:n`
       - Employee <> Expense (@Entity H2) `1:n` bidirectional
