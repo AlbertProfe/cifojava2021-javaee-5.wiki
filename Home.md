@@ -41,6 +41,9 @@ JPA @Entity Employee and Images uploading/downloading
       - Employee <> Enrollment <> Course <> Certificate (@Entity H2)  `n:m`
       - Employee <> EmployeeImage (@Document MongoDB) `1:1` birectional
   - Rest Controller (Employee and EmployeeImage)
+  - CommandLineRunner
+       - HomeController Fill in entities in H2 and assign them
+       - Bug to fix *to do*
   - Employee (Items detail)
       - Courses
         - Add couse to employee
