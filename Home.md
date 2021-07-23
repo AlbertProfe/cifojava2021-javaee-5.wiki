@@ -45,8 +45,11 @@ JPA @Entity Employee and Images uploading/downloading
       - Courses
       - Expenses
       - Holidays *to-do*
-      - Upload Image with Rest Controller via Postman
-      - Employee Detail with upload image option (EmployeImage to mongoDB) with onetone-b (Employee)
+      - Upload Image
+         - Rest Controller via Postman
+      - Employee Detail:
+        - upload image option (EmployeImage to mongoDB)
+        -  `1:1 - bidirectional`  (EmployeImage <> Employee)
 
 
 `Employee JPA relationships:`
