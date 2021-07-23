@@ -64,6 +64,7 @@ JPA @Entity Employee and Images uploading/downloading
         - upload image option (EmployeImage to mongoDB)
         -  `1:1 - bidirectional`  (EmployeImage <> Employee)
 
+screenshoots from app: https://github.com/AlbertProfe/images/tree/main/cifospring2021/mockup
 
 `Employee JPA relationships:`
 
