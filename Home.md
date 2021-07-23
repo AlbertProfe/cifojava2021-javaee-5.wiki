@@ -41,7 +41,7 @@ JPA @Entity Employee and Images uploading/downloading
       - Employee <> Enrollment <> Course <> Certificate (@Entity H2)  `n:m`
       - Employee <> EmployeeImage (@Document MongoDB) `1:1` birectional
   - Rest Controller (Employee and EmployeeImage)
-  - EmployeeItems detail
+  - Employee (Items detail)
       - Courses
         - Add couse to employee
         - Update status
@@ -55,7 +55,7 @@ JPA @Entity Employee and Images uploading/downloading
         - Create holidays *to-do*
       - Upload Image
          - Rest Controller via Postman
-      - Employee Detail:
+      - Add Image:
         - upload image option (EmployeImage to mongoDB)
         -  `1:1 - bidirectional`  (EmployeImage <> Employee)
 
