@@ -43,8 +43,16 @@ JPA @Entity Employee and Images uploading/downloading
   - Rest Controller (Employee and EmployeeImage)
   - EmployeeItems detail
       - Courses
+        - Add couse to employee
+        - Update status
       - Expenses
-      - Holidays *to-do*
+        - Create expense
+        - Delete expense
+        - Update expense
+      - Holidays
+        - Add holidays date
+        - Delete  holidays dates
+        - Create holidays *to-do*
       - Upload Image
          - Rest Controller via Postman
       - Employee Detail:
