@@ -37,6 +37,43 @@ JPA @Entity Employee and Images uploading/downloading
    - Layout and fragment
       - layout.html
       - layout_login.html
+   - Java classes JPA
+      - n:m TA as two @Entity and `1:n` `n:1` `1:n`
+      - Employee <> Expense (@Entity H2) `1:n` bidirectional
+      - Employee <> Holidays (@Entity H2) `1:n` unidirectional
+      - Employee <> Enrollment <> Course <> Certificate (@Entity H2)  `n:m`
+      - Employee <> EmployeeImage (@Document MongoDB) `1:1` birectional
+  - Rest Controller (Employee and EmployeeImage)
+  - CommandLineRunner
+       - HomeController Fill in entities in H2 and assign them
+  - Employee (Items detail)
+      - Courses
+        - Add couse to employee
+        - Update status
+      - Expenses
+        - Create expense
+        - Delete expense
+        - Update expense
+      - Holidays
+        - Add holidays date
+        - Delete  holidays dates
+        - Create holidays
+      - Upload Image
+         - Rest Controller via Postman
+      - Add Image:
+        - upload image option (EmployeImage to mongoDB)
+        -  `1:1 - bidirectional`  (EmployeImage <> Employee)
+
+
+`Employee JPA relationships:`
+
+<a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeCourse.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeCourse.png" width="500"></a>
+
+- employeeCourse3: 
+   - Application.properties: mongoDB and H2
+   - Layout and fragment
+      - layout.html
+      - layout_login.html
       - layout_detail.html *to-do*
    - Java classes JPA
       - n:m TA as two @Entity and `1:n` `n:1` `1:n`
@@ -65,26 +102,6 @@ JPA @Entity Employee and Images uploading/downloading
       - Add Image:
         - upload image option (EmployeImage to mongoDB)
         -  `1:1 - bidirectional`  (EmployeImage <> Employee)
-
-
-`Employee JPA relationships:`
-
-<a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeCourse.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeCourse.png" width="500"></a>
-
-- employeeCourse3: 
-   - Application.properties: mongoDB and H2
-   - Java classes JPA
-      - n:m TA as two @Entity and `1:n` `n:1` `1:n`
-      - Employee <> Expense (@Entity H2) `1:n` bidirectional
-      - Employee <> Holidays (@Entity H2) `1:n` unidirectional
-      - Employee <> Enrollment <> Course <> Certificate (@Entity H2)  `n:m`
-      - Employee <> EmployeeImage (@Document MongoDB) `1:1` birectional
-  - Rest Controller (Employee and EmployeeImage)
-  - EmployeeItems detail
-      - Courses
-      - Expenses
-      - Holidays
-      - Upload Image 
   - Enrollments *to-do*
   - Courses and filters *to-do*
   - Thymeleaf pagination *to-do*
