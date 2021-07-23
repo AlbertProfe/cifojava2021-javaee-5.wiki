@@ -37,7 +37,7 @@ JPA @Entity Employee and Images uploading/downloading
    - Layout and fragment
       - layout.html
       - layout_login.html
-      - layout_detail.html *to-do branch bug_fillin*
+      - layout_detail.html *to-do*
    - Java classes JPA
       - n:m TA as two @Entity and `1:n` `n:1` `1:n`
       - Employee <> Expense (@Entity H2) `1:n` bidirectional
@@ -47,7 +47,7 @@ JPA @Entity Employee and Images uploading/downloading
   - Rest Controller (Employee and EmployeeImage)
   - CommandLineRunner
        - HomeController Fill in entities in H2 and assign them
-       - Bug to fix *to do*
+       - Bug to fix *to do branch bugFillinEntities*
   - Employee (Items detail)
       - Courses
         - Add couse to employee
