@@ -88,8 +88,11 @@ screenshoots from app: https://github.com/AlbertProfe/images/tree/main/cifosprin
   - Rest Controller (Employee and EmployeeImage)
   - CommandLineRunner
        - HomeController Fill in entities in H2 and assign them
-       - Employee @entity with `employeeImageId` string id from mongodb with  *to-do*
-  - Employee (Items detail) *to-do path to mognodb image via rest controller*
+       - Employee @entity
+         - `setEmployeeImageId` with `employeeImageId` string id from mongodb with  *to-do*
+  - Employee (Items detail)
+      - Empployee Detail
+        - Path (th:scr) to mognodb image from `getEmployeeImageId`  via rest controller *to-do*
       - Courses
         - Add couse to employee (insert date and status *to-do*)
         - Update status
