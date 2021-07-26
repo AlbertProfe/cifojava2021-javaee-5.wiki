@@ -68,7 +68,7 @@ screenshoots from app: https://github.com/AlbertProfe/images/tree/main/cifosprin
 
 `How layout works:`
 
-<a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/layout/layout.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/layout/layout.png" width="500"></a>
+<a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/layout/layout_0.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/layout/layout_0.png" width="500"></a>
 
 `Employee JPA relationships:`
 
