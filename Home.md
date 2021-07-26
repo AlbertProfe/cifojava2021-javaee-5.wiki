@@ -34,7 +34,6 @@ JPA @Entity Employee and Images uploading/downloading
    - Layout and fragment
       - layout.html
       - layout_login.html
-      - layout_detail.html
    - Java classes JPA
       - n:m TA as two @Entity and `1:n` `n:1` `1:n`
       - Employee <> Expense (@Entity H2) `1:n` bidirectional
@@ -66,10 +65,6 @@ Deployed on `Heroku`: https://employeecourse.herokuapp.com/
 
 screenshoots from app: https://github.com/AlbertProfe/images/tree/main/cifospring2021/mockup
 
-`How layout works:`
-
-<a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/layout/layout_0.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/layout/layout_0.png" width="500"></a>
-
 `Employee JPA relationships:`
 
 <a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeCourse.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/employeeCourse.png" width="500"></a>
@@ -82,6 +77,7 @@ Code on repo: https://github.com/AlbertProfe/employeecourse
    - Layout and fragment
       - layout.html
       - layout_login.html
+      - layout_detail.html
    - Java classes JPA
       - n:m TA as two @Entity and `1:n` `n:1` `1:n`
       - Employee <> Expense (@Entity H2) `1:n` bidirectional
@@ -119,6 +115,10 @@ Code on repo: https://github.com/AlbertProfe/employeecourse
   - Abstract class and inhrence with audit and DTO *to-do*
   - Java 8 and H2 in memory to `DEPLOY: upload to Heroku`
 
+
+`How layout works:`
+
+<a href="https://github.com/AlbertProfe/images/blob/main/cifospring2021/layout/layout_0.png"><img src="https://github.com/AlbertProfe/images/blob/main/cifospring2021/layout/layout_0.png" width="500"></a>
 ## mongoDBimage (java-EE spring)
 
 - mongoDBimage: MongoDB connection
